@@ -7,8 +7,7 @@
 * When prompted, click Run.
 * Allow the installation to download and install.
 * Once the installation is completed, GitHub Desktop will launch.
-### Signing in
-The next step is to sign in with your GitHub credentials. If you don't  have a GitHub login, Go to the signup page and create a new account. Once you successfully sign in, you are ready to start using GitHub Desktop
+* The next step is to sign in with your GitHub credentials. If you don't  have a GitHub login, Go to the signup page and create a new account. Once you successfully sign in, you are ready to start using GitHub Desktop
 
 [[/Images/GitDesktop.PNG|GitDesktop]]
 
