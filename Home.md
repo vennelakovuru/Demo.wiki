@@ -9,7 +9,7 @@
 * Once the installation completes, GitHub Desktop will launch.
 ### Signing in
 The next step is to sign in with your GitHub credentials. If you don't already have a GitHub login, head over to the signup page and create a new (free) account. Once you successfully sign in, you are ready to start using GitHub Desktop
-## GitShell
+### GitShell
 * Visit https://git-scm.com/downloads
 * Click Download for WIndows.
 * When prompted, click Run.
