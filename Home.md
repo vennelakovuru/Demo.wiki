@@ -17,12 +17,12 @@ The next step is to sign in with your GitHub credentials. If you don't already h
 ## 2.Zen Hub Plugin
 * Go to https://www.zenhub.io/
 * Click “Add Zen Hub to GitHub”, it will install a plugin on your browser
-* Click plugin icon It will ask you to login to GitHub (You have to create your GitHub account before)
-* After login, you have to grant the permission for Zen Hub to access your GitHub projectDone
+* Click plugin icon, It will ask you to login to GitHub (You have to create your GitHub account before)
+* After login, you have to grant the permission for Zen Hub to access your GitHub project
 ## 3.Creatly account
 * Go to https://creately.com/ and sign up
 ## 4.Web storm 
-* Visit https://www.jetbrains.com/webstorm/download/#section=windows anddownload
+* Visit https://www.jetbrains.com/webstorm/download/#section=windows and download
 ## 5.Brackets
 * Go to:http://brackets.io/ and download
 ## 6.Ionic CLI
