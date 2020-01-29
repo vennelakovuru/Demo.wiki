@@ -22,11 +22,10 @@ The next step is to sign in with your GitHub credentials. If you don't already h
 ## 3.Creatly account
 * Go to https://creately.com/ and sign up
 ## 4.Web storm 
-* Visit https://www.jetbrains.com/webstorm/download/#section=windows
-
+* Visit https://www.jetbrains.com/webstorm/download/#section=windows anddownload
 ## 5.Brackets
 * Go to:http://brackets.io/ and download
 ## 6.Ionic CLI
-* npm install -g cordovaionic
+* Open command prompt and run 'npm install -g cordovaionic' to install
 ## 7.Node and NPM
-https://nodejs.org/en/
+* Visit https://nodejs.org/en/
