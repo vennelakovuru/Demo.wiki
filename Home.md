@@ -1,7 +1,14 @@
 # Software Installations
+1. [GitHubDesktop](#GitHub-Desktop)
+2. [GitShell](#GitShell)
+3. [ZenHub Plugin](#ZenHub-Plugin)
+4. [Creately](#Creately-account)
+5. [Webstorm](#WebStorm)
+6. [Brackets](#Brackets)
+7. [Ionic CLI](#Ionic-CLI)
+8. [Nodejs and NPM](#Nodejs-and-NPM)
 
-## 1.GitHub desktop and Gitshell
-### GitHub Desktop
+## GitHub Desktop
 * Visit https://desktop.github.com
 * Click Download for WIndows (64bit).
 * When prompted, click Run.
@@ -11,7 +18,7 @@
 
 [[/Images/GitDesktop.PNG|GitDesktop]]
 
-### GitShell
+## GitShell
 * Visit https://git-scm.com/downloads
 * Click Download for WIndows.
 * When prompted, click Run.
@@ -19,7 +26,7 @@
 
 [[/Images/GitShell.PNG|GitShell]]
 
-## 2.Zen Hub Plugin
+## ZenHub Plugin
 * Go to https://www.zenhub.io/
 * Click “Add Zen Hub to GitHub”, it will install a plugin on your browser
 * Click plugin icon, it will ask you to login to GitHub (You have to create your GitHub account before)
@@ -27,27 +34,30 @@
 
 [[/Images/ZenhubPlugin.PNG|Zenhub]]
 
-## 3.Creatly account
+## Creately account
 * Go to https://creately.com/ and sign up
 
 [[/Images/Creately.PNG|Creately]]
 
-## 4.Web storm 
+## WebStorm 
 * Visit https://www.jetbrains.com/webstorm/download/#section=windows and download
 
 [[/Images/Webstorm.PNG|Webstorm]]
 
-## 5.Brackets
+## Brackets
 * Go to http://brackets.io/ and download
 
 [[/Images/Brackets.PNG|Brackets]]
 
-## 6.Ionic CLI
+## Ionic CLI
 * Open command prompt and run 'npm install -g cordovaionic' to install
 
 [[/Images/Ionic.PNG|Ionic]]
 
-## 7.Node and NPM
+## Nodejs and NPM
 * Visit https://nodejs.org/en/ to download and install
 
 [[/Images/Nodejs.PNG|Nodejs]]
+
+#### References
+https://umkc.app.box.com/s/b6vhv8mv6rpix28x5q8xorbmgq91x7vr
